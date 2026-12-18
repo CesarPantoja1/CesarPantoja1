@@ -10,21 +10,76 @@
 
 ## 👋 ¡Hola! Soy César
 
-Desarrollo APIs con **Java y Python**. Durante un año investigué en [KOSMO](https://github.com/kosmo-platform/KOSMO) cómo usar modelos de lenguaje para generar requisitos y código. En mi proyecto de titulación llevamos esa idea al editor: si cambia una regla de negocio, el equipo puede rastrear qué funcionalidades y archivos están relacionados.
+Desarrollo APIs con **Java y Python**. Mi compañero y yo investigamos y construimos [KOSMO Platform](https://github.com/kosmo-platform/KOSMO) de principio a fin. Nos interesaba una pregunta: **¿cómo puede alguien que conoce su negocio convertir una idea en una aplicación y decidir qué hace cada módulo?**
 
 - 🎓 Curso el último semestre de **Ingeniería de Software** en la Escuela Politécnica Nacional.
 - 🛰️ Terminé **KOSMO Lite**, mi proyecto de titulación. Fui responsable de DevOps y codesarrollé el backend.
 - ☕ Me preparo para el examen **Java SE 21 Developer** y practico con Spring Boot, JUnit y Mockito.
 - 🛡️ Obtuve la certificación **DevSecOps Essentials** de EC-Council.
 
-## 🚀 Proyectos destacados
+## 🌟 KOSMO Platform · De la idea a la aplicación publicada
+
+<table>
+<tr>
+<td width="42%">
+<a href="https://cespan.dev/proyectos/kosmo-platform/"><img width="100%" src="assets/kosmo-platform.svg" alt="KOSMO Platform"></a>
+</td>
+<td width="58%">
+<strong>Spec-Driven Development con agentes de IA</strong>
+<p>La persona describe el producto y revisa una especificación por módulo. KOSMO prepara las tareas técnicas, genera el código, ejecuta pruebas y permite publicar la aplicación en Render desde GitHub.</p>
+<code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>Docker</code>
+</td>
+</tr>
+</table>
+
+[🌐 Ver proyecto](https://cespan.dev/proyectos/kosmo-platform/) · [💻 Repositorio](https://github.com/kosmo-platform/KOSMO) · [📖 Documentación](https://github.com/kosmo-platform/KOSMO#readme) · [⚙️ Backend](https://github.com/kosmo-platform/KOSMO/tree/main/backend#readme)
+
+### 🔎 Por dentro de KOSMO Platform
+
+~~~mermaid
+flowchart TD
+    A[Idea y objetivos] --> B[Brief y hoja de ruta]
+    B --> C[Especificación de cada módulo]
+    C --> D[Visión y requisitos]
+    D --> E[Contrato técnico y tareas]
+    E --> F[Generación con OpenCode]
+    F --> G[Pruebas en un entorno aislado]
+    G -->|Correcciones| F
+    G -->|Publicación opcional| H[GitHub y Render]
+~~~
+
+<details>
+<summary><b>🧩 ¿Qué pasa si cambia una regla del negocio?</b></summary>
+
+Imagina que una reserva se puede cancelar hasta dos horas antes. Si el plazo cambia, ¿qué ocurre con los avisos y la disponibilidad? Los agentes revisan las dependencias entre módulos y proponen ajustes. Cuando el usuario los acepta, KOSMO sincroniza las especificaciones afectadas.
+
+[Ver mi cambio en la sincronización de especificaciones](https://github.com/kosmo-platform/KOSMO/commit/a28bcba0342f936a3116b4ea5436f9de77c092bc)
+</details>
+
+<details>
+<summary><b>🧪 ¿Cómo comprobamos el código generado?</b></summary>
+
+OpenCode trabaja en un contenedor. KOSMO comprueba las migraciones de base de datos, ejecuta pruebas de la especificación con pytest, compila la interfaz y prueba recorridos en el navegador. Si detecta errores, puede intentar corregirlos y volver a ejecutar las comprobaciones.
+
+[Consultar la arquitectura del backend](https://github.com/kosmo-platform/KOSMO/blob/main/backend/README.md)
+</details>
+
+<details>
+<summary><b>🚀 ¿Cómo llega la aplicación a producción?</b></summary>
+
+El proyecto puede quedarse en local o sincronizarse con GitHub. Para publicarlo en Render automatizamos la configuración con Blueprints y el seguimiento de los despliegues existentes.
+
+[Automatización con Blueprints](https://github.com/kosmo-platform/KOSMO/commit/2b66fbb0234b2ab30efaa08e573488761d7a6909) · [Seguimiento de despliegues](https://github.com/kosmo-platform/KOSMO/commit/d3d0093e2f7edcd1d8a10738f653ba79dc7003d8)
+</details>
+
+## 🚀 Otros proyectos destacados
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://cespan.dev/proyectos/kosmo-lite/"><img width="100%" src="assets/kosmo.svg" alt="KOSMO Lite"></a>
 <h3>🪐 KOSMO Lite</h3>
-Los agentes ayudan a definir funcionalidades, redactar requisitos EARS y generar una aplicación Next.js. El equipo puede rastrear qué archivos corresponden a cada requisito.
+<strong>De la idea al código con Spec-Driven Development.</strong> El equipo define las funcionalidades, revisa los requisitos EARS y genera una aplicación Next.js con trazabilidad hasta los archivos.
 <p><code>FastAPI</code> <code>Next.js</code> <code>OpenCode</code></p>
 <a href="https://github.com/CesarPantoja1/KOSMO-lite">Código</a> · <a href="https://cespan.dev/proyectos/kosmo-lite/">Ver proyecto ↗</a>
 </td>
@@ -90,56 +145,11 @@ Gestión de tiendas que distingue los datos generales del cliente de sus membres
 
 <table>
 <tr><td><b>⚙️ Backend y datos</b></td><td><img height="38" alt="Java, Spring, Python, FastAPI, Flask, PostgreSQL" src="https://skillicons.dev/icons?i=java,spring,python,fastapi,flask,postgres"></td></tr>
-<tr><td><b>☁️ Cloud y DevOps</b></td><td><img height="38" alt="Docker, GitHub Actions, AWS, Azure, Prometheus, Grafana" src="https://skillicons.dev/icons?i=docker,githubactions,aws,azure,prometheus,grafana"></td></tr>
+<tr><td><b>☁️ Cloud y DevOps</b></td><td><img height="38" alt="Docker, GitHub Actions, AWS, Azure, Prometheus, Grafana" src="https://skillicons.dev/icons?i=docker,githubactions,aws,azure,prometheus,grafana"> <code>Azure DevOps</code></td></tr>
 <tr><td><b>🎨 Frontend</b></td><td><img height="38" alt="TypeScript, Angular, React, Next.js, Astro, Tailwind CSS" src="https://skillicons.dev/icons?i=ts,angular,react,nextjs,astro,tailwind"></td></tr>
 <tr><td><b>🧠 IA aplicada</b></td><td><code>LangGraph</code> <code>LangChain</code> <code>LangSmith</code> <code>PydanticAI</code> <code>RAG</code> <code>MCP</code></td></tr>
 <tr><td><b>🧪 Calidad y operación</b></td><td><code>JUnit</code> <code>Mockito</code> <code>pytest</code> <code>Loki</code> <code>CI/CD</code></td></tr>
 </table>
-
-## 🔎 Por dentro de KOSMO Lite
-
-<details>
-<summary><b>🧩 ¿Cómo pasa una idea al código?</b></summary>
-
-El equipo define la visión del producto y sus reglas de negocio. Con ayuda de agentes de IA, desglosa las funcionalidades y redacta requisitos en formato EARS con criterios de aceptación. **OpenCode** genera la implementación por funcionalidad y el backend ejecuta controles de tipos, pruebas y compilación.
-
-~~~mermaid
-flowchart TD
-    A[Descubrimiento] --> B[Funcionalidades]
-    B --> C[Requisitos EARS]
-    C --> D[Generación con OpenCode]
-    D --> E[Aplicación Next.js]
-    E -. Archivos vinculados .-> C
-~~~
-
-[Documentación del backend](https://github.com/CesarPantoja1/KOSMO-lite/blob/HEAD/backend/README.md)
-</details>
-
-<details>
-<summary><b>🤖 ¿Cómo llega una sugerencia del agente al editor?</b></summary>
-
-Cuando el usuario describe una funcionalidad, el equipo puede revisar la propuesta sin esperar a que se genere toda la respuesta. Integré **Server-Sent Events** en el backend para que el editor muestre cada fragmento a medida que llega.
-
-~~~mermaid
-flowchart LR
-    A[Editor en Next.js] -->|Solicitud| B[API en FastAPI]
-    B --> C[Agente de IA]
-    C -->|Fragmentos| B
-    B -->|Server-Sent Events| A
-~~~
-
-[Ver capturas del editor](https://cespan.dev/proyectos/kosmo-lite/)
-</details>
-
-<details>
-<summary><b>🐳 ¿Qué pasa entre un cambio de código y producción?</b></summary>
-
-Configuré **GitHub Actions** para desplegar en Oracle Cloud la misma imagen Docker que validamos en AWS EC2. Separé las bases de datos por entorno y automaticé las migraciones con Alembic.
-
-Para investigar errores de la API, combiné métricas de **Prometheus** y registros de **Loki** en Grafana.
-
-[Explorar los anexos técnicos](https://cesarpantoja1.github.io/kosmo-lite-anexos/)
-</details>
 
 ---
 

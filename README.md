@@ -10,7 +10,7 @@
 
 ## 👋 ¡Hola! Soy César
 
-Desarrollo APIs con **Java y Python**. Mi compañero y yo investigamos y construimos [KOSMO Platform](https://github.com/kosmo-platform/KOSMO) de principio a fin. Nos interesaba una pregunta: **¿cómo puede alguien que conoce su negocio convertir una idea en una aplicación y decidir qué hace cada módulo?**
+Desarrollo APIs con **Java y Python**. Durante un año trabajé en [KOSMO Platform](https://github.com/kosmo-platform/KOSMO) como ayudante de investigación en la Escuela Politécnica Nacional. Diseñé agentes de IA, comparé modelos de lenguaje y automaticé la publicación de aplicaciones en la nube.
 
 - 🎓 Curso el último semestre de **Ingeniería de Software** en la Escuela Politécnica Nacional.
 - 🛰️ Terminé **KOSMO Lite**, mi proyecto de titulación. Fui responsable de DevOps y codesarrollé el backend.
@@ -26,51 +26,13 @@ Desarrollo APIs con **Java y Python**. Mi compañero y yo investigamos y constru
 </td>
 <td width="58%">
 <strong>Spec-Driven Development con agentes de IA</strong>
-<p>La persona describe el producto y revisa una especificación por módulo. KOSMO prepara las tareas técnicas, genera el código, ejecuta pruebas y permite publicar la aplicación en Render desde GitHub.</p>
+<p>Implementé un flujo que lleva una idea desde la definición de módulos hasta una aplicación publicada. Integré agentes para redactar y revisar especificaciones, sincronicé los cambios entre documentos y automaticé los despliegues en Render.</p>
 <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>Docker</code>
 </td>
 </tr>
 </table>
 
 [🌐 Ver proyecto](https://cespan.dev/proyectos/kosmo-platform/) · [💻 Repositorio](https://github.com/kosmo-platform/KOSMO) · [📖 Documentación](https://github.com/kosmo-platform/KOSMO#readme) · [⚙️ Backend](https://github.com/kosmo-platform/KOSMO/tree/main/backend#readme)
-
-### 🔎 Por dentro de KOSMO Platform
-
-~~~mermaid
-flowchart TD
-    A[Idea y objetivos] --> B[Brief y hoja de ruta]
-    B --> C[Especificación de cada módulo]
-    C --> D[Visión y requisitos]
-    D --> E[Contrato técnico y tareas]
-    E --> F[Generación con OpenCode]
-    F --> G[Pruebas en un entorno aislado]
-    G -->|Correcciones| F
-    G -->|Publicación opcional| H[GitHub y Render]
-~~~
-
-<details>
-<summary><b>🧩 ¿Qué pasa si cambia una regla del negocio?</b></summary>
-
-Imagina que una reserva se puede cancelar hasta dos horas antes. Si el plazo cambia, ¿qué ocurre con los avisos y la disponibilidad? Los agentes revisan las dependencias entre módulos y proponen ajustes. Cuando el usuario los acepta, KOSMO sincroniza las especificaciones afectadas.
-
-[Ver mi cambio en la sincronización de especificaciones](https://github.com/kosmo-platform/KOSMO/commit/a28bcba0342f936a3116b4ea5436f9de77c092bc)
-</details>
-
-<details>
-<summary><b>🧪 ¿Cómo comprobamos el código generado?</b></summary>
-
-OpenCode trabaja en un contenedor. KOSMO comprueba las migraciones de base de datos, ejecuta pruebas de la especificación con pytest, compila la interfaz y prueba recorridos en el navegador. Si detecta errores, puede intentar corregirlos y volver a ejecutar las comprobaciones.
-
-[Consultar la arquitectura del backend](https://github.com/kosmo-platform/KOSMO/blob/main/backend/README.md)
-</details>
-
-<details>
-<summary><b>🚀 ¿Cómo llega la aplicación a producción?</b></summary>
-
-El proyecto puede quedarse en local o sincronizarse con GitHub. Para publicarlo en Render automatizamos la configuración con Blueprints y el seguimiento de los despliegues existentes.
-
-[Automatización con Blueprints](https://github.com/kosmo-platform/KOSMO/commit/2b66fbb0234b2ab30efaa08e573488761d7a6909) · [Seguimiento de despliegues](https://github.com/kosmo-platform/KOSMO/commit/d3d0093e2f7edcd1d8a10738f653ba79dc7003d8)
-</details>
 
 ## 🚀 Otros proyectos destacados
 
@@ -145,11 +107,60 @@ Gestión de tiendas que distingue los datos generales del cliente de sus membres
 
 <table>
 <tr><td><b>⚙️ Backend y datos</b></td><td><img height="38" alt="Java, Spring, Python, FastAPI, Flask, PostgreSQL" src="https://skillicons.dev/icons?i=java,spring,python,fastapi,flask,postgres"></td></tr>
-<tr><td><b>☁️ Cloud y DevOps</b></td><td><img height="38" alt="Docker, GitHub Actions, AWS, Azure, Prometheus, Grafana" src="https://skillicons.dev/icons?i=docker,githubactions,aws,azure,prometheus,grafana"> <code>Azure DevOps</code></td></tr>
+<tr><td><b>☁️ Cloud y DevOps</b></td><td><img height="38" alt="Docker, GitHub Actions, AWS, Azure, Prometheus, Grafana" src="https://skillicons.dev/icons?i=docker,githubactions,aws,azure,prometheus,grafana">&nbsp;<img height="38" width="38" src="assets/azure-devops.svg" alt="Azure DevOps" title="Azure DevOps"></td></tr>
 <tr><td><b>🎨 Frontend</b></td><td><img height="38" alt="TypeScript, Angular, React, Next.js, Astro, Tailwind CSS" src="https://skillicons.dev/icons?i=ts,angular,react,nextjs,astro,tailwind"></td></tr>
 <tr><td><b>🧠 IA aplicada</b></td><td><code>LangGraph</code> <code>LangChain</code> <code>LangSmith</code> <code>PydanticAI</code> <code>RAG</code> <code>MCP</code></td></tr>
 <tr><td><b>🧪 Calidad y operación</b></td><td><code>JUnit</code> <code>Mockito</code> <code>pytest</code> <code>Loki</code> <code>CI/CD</code></td></tr>
 </table>
+
+## 🔎 Por dentro de KOSMO Platform
+
+[Explorar el flujo SDD y la arquitectura de los agentes ↗](https://cespan.dev/proyectos/kosmo-platform/#flujo-sdd)
+
+
+~~~mermaid
+flowchart TD
+    A[Idea y objetivos] --> B[Brief y hoja de ruta]
+    B --> C[Especificación de cada módulo]
+    C --> D[Visión y requisitos]
+    D --> E[Contrato técnico y tareas]
+    E --> F[Generación con OpenCode]
+    F --> G[Pruebas en un entorno aislado]
+    G -->|Correcciones| F
+    G -->|Publicación opcional| H[GitHub y Render]
+~~~
+
+<details>
+<summary><b>🧠 ¿Cómo se revisa una especificación?</b></summary>
+
+En LangGraph, el creador redacta el borrador. Si la respuesta se corta, el extensor continúa desde el último fragmento. El revisor evalúa el documento con una rúbrica y devuelve observaciones al creador. El ciclo termina cuando se cumplen los criterios o se alcanza el límite de revisiones.
+
+[Ver el grafo de agentes en Python](https://github.com/kosmo-platform/KOSMO/blob/main/backend/app/modules/agents/common/phase_graph.py)
+</details>
+
+<details>
+<summary><b>🧩 ¿Qué pasa si cambia una regla del negocio?</b></summary>
+
+Imagina que una reserva se puede cancelar hasta dos horas antes. Si el plazo cambia, ¿qué ocurre con los avisos y la disponibilidad? Los agentes revisan las dependencias entre módulos y proponen ajustes. Cuando el usuario los acepta, KOSMO sincroniza las especificaciones afectadas.
+
+[Ver mi cambio en la sincronización de especificaciones](https://github.com/kosmo-platform/KOSMO/commit/a28bcba0342f936a3116b4ea5436f9de77c092bc)
+</details>
+
+<details>
+<summary><b>🧪 ¿Cómo comprueba KOSMO el código generado?</b></summary>
+
+OpenCode trabaja en un contenedor. KOSMO comprueba las migraciones de base de datos, ejecuta pruebas de la especificación con pytest, compila la interfaz y prueba recorridos en el navegador. Si detecta errores, puede intentar corregirlos y volver a ejecutar las comprobaciones.
+
+[Consultar la arquitectura del backend](https://github.com/kosmo-platform/KOSMO/blob/main/backend/README.md)
+</details>
+
+<details>
+<summary><b>🚀 ¿Cómo llega la aplicación a producción?</b></summary>
+
+El proyecto puede quedarse en local o sincronizarse con GitHub. Para publicarlo en Render automaticé la configuración con Blueprints y el seguimiento de los despliegues existentes.
+
+[Automatización con Blueprints](https://github.com/kosmo-platform/KOSMO/commit/2b66fbb0234b2ab30efaa08e573488761d7a6909) · [Seguimiento de despliegues](https://github.com/kosmo-platform/KOSMO/commit/d3d0093e2f7edcd1d8a10738f653ba79dc7003d8)
+</details>
 
 ---
 

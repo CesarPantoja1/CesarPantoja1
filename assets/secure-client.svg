@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330">
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#082744"/><stop offset="1" stop-color="#087973"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="white" opacity=".17"/></pattern>
+  </defs>
+  <rect width="600" height="330" fill="url(#bg)"/>
+  <rect width="600" height="330" fill="url(#dots)"/>
+  <g fill="none" stroke="#7cf5cd" opacity=".26">
+    <path d="M-40 110Q200 -38 400 62T680 8M-40 88Q200 -60 400 40T680 -14M-40 290Q170 185 360 265T650 194M-40 310Q170 205 360 285T650 214"/>
+  </g>
+  <g transform="translate(134 165)" stroke="#7cf5cd" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M0-56L48-37V-4Q48 32 0 60Q-48 32-48-4V-37Z" fill="#0e475a"/><path d="M-22 0L-6 16L23-14" stroke="white" stroke-width="10"/></g>
+  <g font-family="Arial,sans-serif" font-weight="bold" letter-spacing="-1.6">
+    <text x="217" y="158" font-size="43" fill="white">SecureClient</text>
+    <text x="219" y="207" fill="#7cf5cd" font-size="39">Manager</text>
+  </g>
+</svg>

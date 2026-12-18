@@ -10,7 +10,7 @@
 
 ## 👋 ¡Hola! Soy César
 
-¿Cómo sabe un agente de IA que entendió lo que pidió un usuario? Pasé un año explorando esa pregunta como ayudante de investigación en [KOSMO](https://github.com/kosmo-platform/KOSMO). Hoy me gusta trabajar en los dos lados de esa conversación: **los agentes que hacen las preguntas y las APIs que llevan las respuestas al editor**.
+Desarrollo APIs con **Java y Python**. Durante un año investigué en [KOSMO](https://github.com/kosmo-platform/KOSMO) cómo usar modelos de lenguaje para generar requisitos y código. En mi proyecto de titulación llevamos esa idea al editor: si cambia una regla de negocio, el equipo puede rastrear qué funcionalidades y archivos están relacionados.
 
 - 🎓 Curso el último semestre de **Ingeniería de Software** en la Escuela Politécnica Nacional.
 - 🛰️ Terminé **KOSMO Lite**, mi proyecto de titulación. Fui responsable de DevOps y codesarrollé el backend.
@@ -21,26 +21,67 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/CesarPantoja1/KOSMO-lite"><img width="100%" src="assets/kosmo.svg" alt="KOSMO Lite"></a>
+<td width="50%" valign="top">
+<a href="https://cespan.dev/proyectos/kosmo-lite/"><img width="100%" src="assets/kosmo.svg" alt="KOSMO Lite"></a>
 <h3>🪐 KOSMO Lite</h3>
-Un editor donde el equipo convierte una conversación con un agente en requisitos verificables.
-<p><code>FastAPI</code> <code>Next.js</code> <code>SSE</code></p>
-<a href="https://github.com/CesarPantoja1/KOSMO-lite">Código</a> · <a href="https://cespan.dev/proyectos/kosmo-lite/">Ver editor ↗</a>
+Los agentes ayudan a definir funcionalidades, redactar requisitos EARS y generar una aplicación Next.js. El equipo puede rastrear qué archivos corresponden a cada requisito.
+<p><code>FastAPI</code> <code>Next.js</code> <code>OpenCode</code></p>
+<a href="https://github.com/CesarPantoja1/KOSMO-lite">Código</a> · <a href="https://cespan.dev/proyectos/kosmo-lite/">Ver proyecto ↗</a>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/CesarPantoja1/entre-estantes"><img width="100%" src="assets/estantes.svg" alt="Entre Estantes"></a>
+<td width="50%" valign="top">
+<a href="https://cespan.dev/proyectos/secure-client/"><img width="100%" src="assets/secure-client.svg" alt="SecureClient Manager"></a>
+<h3>🛡️ SecureClient Manager</h3>
+Un espacio para gestionar clientes, tareas y notas. Los permisos por rol y las políticas por fila separan los datos de cada empresa.
+<p><code>FastAPI</code> <code>React</code> <code>Supabase</code></p>
+<a href="https://github.com/CesarPantoja1/Secure-Client">Código</a> · <a href="https://cespan.dev/proyectos/secure-client/">Ver proyecto ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cespan.dev/proyectos/eatwiseia/"><img width="100%" src="assets/eatwiseia.svg" alt="EatWiseIA"></a>
+<h3>🥗 EatWiseIA</h3>
+Un recomendador que usa K-Means y vecinos cercanos para buscar recetas según calorías, proteínas, carbohidratos y grasas.
+<p><code>Flask</code> <code>K-Means</code> <code>KNN</code></p>
+<a href="https://github.com/CesarPantoja1/EatWiseIA">Código</a> · <a href="https://cespan.dev/proyectos/eatwiseia/">Ver proyecto ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://cespan.dev/proyectos/entre-estantes/"><img width="100%" src="assets/estantes.svg" alt="Entre Estantes"></a>
 <h3>📚 Entre Estantes</h3>
-Un catálogo que muestra cada libro una sola vez y cuenta cuántos ejemplares se pueden retirar.
-<p><code>Spring Boot</code> <code>Angular</code> <code>SQL</code></p>
-<a href="https://github.com/CesarPantoja1/entre-estantes">Código</a> · <a href="https://cespan.dev/proyectos/entre-estantes/">Ver catálogo ↗</a>
+Un catálogo de biblioteca que agrupa los ejemplares de cada título y cuenta cuántos están disponibles para préstamo.
+<p><code>Spring Boot</code> <code>Angular</code> <code>PostgreSQL</code></p>
+<a href="https://github.com/CesarPantoja1/entre-estantes">Código</a> · <a href="https://cespan.dev/proyectos/entre-estantes/">Ver proyecto ↗</a>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/CesarPantoja1/pasalibro-microservices"><img width="100%" src="assets/pasalibro.svg" alt="PasaLibro"></a>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cespan.dev/proyectos/migrafacil/"><img width="100%" src="assets/migrafacil.svg" alt="MigraFácil"></a>
+<h3>✈️ MigraFácil</h3>
+Clientes y asesores pueden seguir solicitudes migratorias, revisar documentos y preparar entrevistas con simulacros.
+<p><code>Django</code> <code>React</code> <code>JWT</code></p>
+<a href="https://github.com/CesarPantoja1/immigration-crm">Código</a> · <a href="https://cespan.dev/proyectos/migrafacil/">Ver proyecto ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://cespan.dev/proyectos/pasalibro/"><img width="100%" src="assets/pasalibro.svg" alt="PasaLibro"></a>
 <h3>💬 PasaLibro</h3>
-Una plataforma para buscar libros por nivel de inglés y conversar con el vendedor en tiempo real.
+Una plataforma para buscar libros por nivel de inglés, consultar el perfil del vendedor y conversar en tiempo real.
 <p><code>Flask</code> <code>React</code> <code>WebSockets</code></p>
 <a href="https://github.com/CesarPantoja1/pasalibro-microservices">Código</a> · <a href="https://cespan.dev/proyectos/pasalibro/">Ver proyecto ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cespan.dev/proyectos/entrenamiento-cognitivo/"><img width="100%" src="assets/entrenamiento-cognitivo.svg" alt="Entrenamiento cognitivo"></a>
+<h3>🧠 Entrenamiento cognitivo</h3>
+Juegos de memoria, lógica y atención con instrucciones visuales, navegación por teclado y alto contraste.
+<p><code>React</code> <code>TypeScript</code> <code>Tailwind</code></p>
+<a href="https://github.com/CesarPantoja1/cognitive-usability_game">Código</a> · <a href="https://cespan.dev/proyectos/entrenamiento-cognitivo/">Ver proyecto ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://cespan.dev/proyectos/aplicativo-bdd/"><img width="100%" src="assets/aplicativo-bdd.svg" alt="Aplicativo BDD"></a>
+<h3>🏪 Aplicativo BDD</h3>
+Gestión de tiendas que distingue los datos generales del cliente de sus membresías y permite consultar productos por sucursal.
+<p><code>Flask</code> <code>SQLAlchemy</code> <code>SQL</code></p>
+<a href="https://github.com/CesarPantoja1/Aplicativo-BDD">Código</a> · <a href="https://cespan.dev/proyectos/aplicativo-bdd/">Ver proyecto ↗</a>
 </td>
 </tr>
 </table>
@@ -56,6 +97,23 @@ Una plataforma para buscar libros por nivel de inglés y conversar con el vended
 </table>
 
 ## 🔎 Por dentro de KOSMO Lite
+
+<details>
+<summary><b>🧩 ¿Cómo pasa una idea al código?</b></summary>
+
+El equipo define la visión del producto y sus reglas de negocio. Con ayuda de agentes de IA, desglosa las funcionalidades y redacta requisitos en formato EARS con criterios de aceptación. **OpenCode** genera la implementación por funcionalidad y el backend ejecuta controles de tipos, pruebas y compilación.
+
+~~~mermaid
+flowchart TD
+    A[Descubrimiento] --> B[Funcionalidades]
+    B --> C[Requisitos EARS]
+    C --> D[Generación con OpenCode]
+    D --> E[Aplicación Next.js]
+    E -. Archivos vinculados .-> C
+~~~
+
+[Documentación del backend](https://github.com/CesarPantoja1/KOSMO-lite/blob/HEAD/backend/README.md)
+</details>
 
 <details>
 <summary><b>🤖 ¿Cómo llega una sugerencia del agente al editor?</b></summary>

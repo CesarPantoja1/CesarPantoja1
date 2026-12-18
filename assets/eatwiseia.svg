@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330">
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#104837"/><stop offset="1" stop-color="#287445"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="white" opacity=".17"/></pattern>
+  </defs>
+  <rect width="600" height="330" fill="url(#bg)"/>
+  <rect width="600" height="330" fill="url(#dots)"/>
+  <g fill="none" stroke="#def792" opacity=".26">
+    <path d="M-40 110Q200 -38 400 62T680 8M-40 88Q200 -60 400 40T680 -14M-40 290Q170 185 360 265T650 194M-40 310Q170 205 360 285T650 214"/>
+  </g>
+  <g transform="translate(134 165)" stroke="#def792" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"><circle r="52"/><circle r="39" stroke-width="2"/><path fill="#def792" d="M-17 19Q-31-12 23-24Q25 25-17 19Z"/><path d="M-27 28L9-8" stroke="#144e35"/></g>
+  <g font-family="Arial,sans-serif" font-weight="bold" letter-spacing="-1.6">
+    <text x="217" y="182" font-size="58" fill="white">EatWiseIA</text>
+  </g>
+</svg>

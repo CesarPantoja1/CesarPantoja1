@@ -4,7 +4,7 @@
 
 Desarrollo APIs con **Java y Spring Boot** y **Python y FastAPI**. Me interesa cómo pasa una idea de la conversación con un usuario al código que se ejecuta en producción.
 
-[Portafolio](https://cespan.dev/) · [CV en español](https://cespan.dev/Cesar-Pantoja-ES.pdf) · [English résumé](https://cespan.dev/Cesar-Pantoja-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/pantoja-c%C3%A9sar-82799b275/) · [Correo](mailto:cesarpantoja475@gmail.com)
+[Portafolio](https://cespan.dev/) · [CV en español](https://cespan.dev/Cesar-Pantoja-ES.pdf?v=9456bb6) · [English résumé](https://cespan.dev/Cesar-Pantoja-EN.pdf?v=9456bb6) · [LinkedIn](https://www.linkedin.com/in/pantoja-c%C3%A9sar-82799b275/) · [Correo](mailto:cesarpantoja475@gmail.com)
 
 ## De la investigación al producto
 

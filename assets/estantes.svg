@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330">
+  <defs>
+    <linearGradient id="peach" x2="1" y2="1"><stop stop-color="#ffdfac"/><stop offset="1" stop-color="#ffa587"/></linearGradient>
+  </defs>
+  <path fill="url(#peach)" d="M0 0h600v330H0z"/>
+  <g fill="#fff3ce" opacity=".38">
+    <path d="M0 163Q121 147 171 82T359 0H0Z"/>
+    <path d="M600 149Q540 148 499 219T279 330H600Z"/>
+  </g>
+  <g fill="none" stroke="#fff9eb" opacity=".6" stroke-width="1.6">
+    <path d="M-25 116Q90 162 177 49T376 -24M218 340Q390 333 477 210T620 135"/>
+    <circle cx="135" cy="260" r="5"/><circle cx="450" cy="75" r="5"/>
+  </g>
+  <g transform="translate(105 118) rotate(-10 50 50)">
+    <rect x="5" y="66" width="103" height="30" rx="7" fill="#8f4632"/>
+    <rect x="16" y="72" width="92" height="18" rx="4" fill="#fff7e1"/>
+    <rect x="14" y="34" width="106" height="32" rx="7" fill="#f87646"/>
+    <rect x="14" y="40" width="96" height="20" rx="4" fill="#fff4e2"/>
+    <rect x="3" y="3" width="107" height="31" rx="7" fill="#1c6664"/>
+    <rect x="15" y="9" width="95" height="19" rx="4" fill="#fff7e1"/>
+    <path d="M70 18h15v26l-7-5-8 5Z" fill="#e6512c"/>
+  </g>
+  <g fill="#642f25" font-family="Georgia,serif" font-weight="bold" font-size="59" letter-spacing="-2">
+    <text x="253" y="159">Entre</text><text x="253" y="213">Estantes</text>
+  </g>
+  <g fill="#fff8e8"><path d="M503 110q1 14 14 15-13 1-14 15-1-14-14-15 13-1 14-15M192 69q0 12 12 12-12 0-12 12 0-12-12-12 12 0 12-12"/></g>
+</svg>

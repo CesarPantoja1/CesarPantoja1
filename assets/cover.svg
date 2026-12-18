@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="266" viewBox="0 0 1080 266" role="img" aria-label="César Pantoja · Backend e inteligencia artificial aplicada">
+ <defs>
+  <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0c102b"/><stop offset=".58" stop-color="#1d1950"/><stop offset="1" stop-color="#4230a1"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#c5caff" opacity=".24"/></pattern>
+  <linearGradient id="orb" x2=".65" y2="1"><stop stop-color="#68f9e2"/><stop offset=".4" stop-color="#777aff"/><stop offset=".8" stop-color="#432aaa"/><stop offset="1" stop-color="#22145b"/></linearGradient>
+  <path id="star" d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#e5e8ff"/>
+ </defs>
+ <rect width="1080" height="266" rx="22" fill="url(#bg)"/>
+ <rect width="1080" height="266" rx="22" fill="url(#grid)"/>
+ <g font-family="Segoe UI,Arial,sans-serif">
+  <text x="54" y="60" font-size="17" font-weight="bold" letter-spacing="3" fill="#7ff4e5">CESPAN.DEV   /   QUITO, EC</text>
+  <text x="50" y="139" fill="white" font-size="76" font-weight="700" letter-spacing="-3">César Pantoja<tspan fill="#85f4dc">.</tspan></text>
+  <text x="54" y="190" fill="#e4e1ff" font-size="31">Backend e IA aplicada</text>
+  <text x="55" y="230" fill="#bfb8ff" font-size="18" font-family="Consolas,monospace">Java  ·  Python  ·  Cloud  ·  DevOps</text>
+ </g>
+ <g transform="translate(833 133) rotate(-21)" fill="none" stroke="#a89dfc">
+  <ellipse rx="274" ry="114" opacity=".35"/><ellipse rx="216" ry="89" opacity=".5"/>
+  <ellipse rx="173" ry="49" stroke="#a5fdf1"/>
+  <circle r="93" fill="url(#orb)" stroke="#abaaff"/>
+  <path d="M-173 0A173 49 0 0 0 173 0" stroke="#bdf9fc" stroke-width="2"/>
+  <circle cx="-173" r="7" fill="#6fffe1"/><circle cx="190" cy="42" r="5" fill="#ffdd99"/>
+ </g>
+ <path d="M800 104l-23 20 23 20M865 104l23 20-23 20M843 90l-20 63" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <g xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="#star" x="658" y="57"/><use xlink:href="#star" x="975" y="215"/><use xlink:href="#star" x="598" y="189"/></g>
+</svg>

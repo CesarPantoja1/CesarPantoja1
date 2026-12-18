@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#2249bd"/><stop offset=".56" stop-color="#2284d9"/><stop offset="1" stop-color="#54cced"/></linearGradient>
+    <pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity=".25"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h600v330H0z"/>
+  <path fill="url(#dots)" d="M0 0h600v330H0z"/>
+  <path d="M-50 35Q164 32 81 101T19 222Q52 251 116 205M679 198Q463 278 540 232T509 300L355 380" stroke="#c2e8ff" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="6 10" fill="none"/>
+  <g fill="#a8f8ed"><circle cx="390" cy="68" r="4"/><circle cx="152" cy="272" r="3"/><path d="M463 225q0 12 11 12-11 0-11 12 0-12-11-12 11 0 11-12"/></g>
+  <g transform="translate(111 119)">
+    <path fill="#9af5ef" d="M0 13Q25 9 46 25V91Q22 76 0 79Z"/>
+    <path fill="white" d="M54 25Q75 9 100 13V79Q78 76 54 91Z"/>
+    <path d="M8 1Q33 1 46 18M54 18Q72 0 92 1" fill="none" stroke="white" stroke-width="5"/>
+  </g>
+  <text x="235" y="185" font-family="Arial,sans-serif" letter-spacing="-2.3" font-weight="bold" font-size="58" fill="white">Pasa<tspan fill="#adfff5">Libro</tspan></text>
+</svg>
